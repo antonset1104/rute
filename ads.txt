@@ -1,1 +1,2 @@
-google.com, pub-6180580801533680, DIRECT, f08c47fec0942fa0
+# Google AdSense is not used on this property.
+# Monetag and Adsterra delivery is managed by the Vijeron edge Worker.
