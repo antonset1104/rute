@@ -2,64 +2,64 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- Home Page / Interactive Transit Map -->
   <url>
-    <loc>https://rute.vijeron.com/</loc>
-    <lastmod>2026-09-21</lastmod>
+    <loc>https://rute.vijeron.com/id/</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
 
   <!-- Stations Directory -->
   <url>
-    <loc>https://rute.vijeron.com/stations</loc>
-    <lastmod>2026-09-21</lastmod>
+    <loc>https://rute.vijeron.com/id/stations</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <!-- Lines & Corridors -->
   <url>
-    <loc>https://rute.vijeron.com/lines</loc>
-    <lastmod>2026-09-21</lastmod>
+    <loc>https://rute.vijeron.com/id/lines</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <!-- Fares & JakLingko Guide -->
   <url>
-    <loc>https://rute.vijeron.com/fares</loc>
-    <lastmod>2026-09-21</lastmod>
+    <loc>https://rute.vijeron.com/id/fares</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <!-- Jakarta Tourism Transit Guide -->
   <url>
-    <loc>https://rute.vijeron.com/tourism</loc>
-    <lastmod>2026-09-21</lastmod>
+    <loc>https://rute.vijeron.com/id/tourism</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <!-- Privacy Policy (Google AdSense Audit Compliant) -->
   <url>
-    <loc>https://rute.vijeron.com/privacy-policy</loc>
-    <lastmod>2026-09-21</lastmod>
+    <loc>https://rute.vijeron.com/id/privacy-policy</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
 
   <!-- Terms of Service -->
   <url>
-    <loc>https://rute.vijeron.com/terms</loc>
-    <lastmod>2026-09-21</lastmod>
+    <loc>https://rute.vijeron.com/id/terms</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
 
   <!-- Contact -->
   <url>
-    <loc>https://rute.vijeron.com/contact</loc>
-    <lastmod>2026-09-21</lastmod>
+    <loc>https://rute.vijeron.com/id/contact</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>

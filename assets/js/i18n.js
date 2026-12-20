@@ -17,7 +17,7 @@ const I18N_LANGUAGES = {
 
 const I18N_TRANSLATIONS = {
   id: {
-    siteTitle: 'Peta & Rute MRT, KRL, LRT, TransJakarta',
+    siteTitle: 'Peta Rute Jakarta: MRT, KRL, LRT & TransJakarta',
     siteTagline: 'Panduan Lengkap MRT, LRT, Commuter Line, Kereta Cepat Whoosh, KA Bandara, dan TransJakarta',
     navMap: 'Peta Interaktif',
     navPlanner: 'Cari Rute',
@@ -27,7 +27,7 @@ const I18N_TRANSLATIONS = {
     navTourism: 'Panduan Wisata',
     navPrivacy: 'Kebijakan Privasi',
     heroBadge: 'Peta Integrasi Resmi Jabodetabek 2026',
-    heroTitle: 'Jelajahi Jakarta dengan Transportasi Publik Terintegrasi',
+    heroTitle: 'Peta dan Pencari Rute Transportasi Jakarta',
     heroSubtitle: 'Rencanakan perjalanan dengan mudah melintasi 8 moda transportasi: MRT Jakarta, LRT Jabodebek, LRT Jakarta, KRL Commuter Line, Kereta Cepat Whoosh, KA Bandara, TransJakarta, dan Mikrotrans.',
     searchPlaceholderOrigin: 'Pilih stasiun keberangkatan...',
     searchPlaceholderDest: 'Pilih stasiun tujuan...',
