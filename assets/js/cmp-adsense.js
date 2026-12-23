@@ -1,8 +1,7 @@
-// Consent Management Platform (CMP) & Google AdSense / Analytics Controller
-// Compliant with Google AdSense Program Policies, EU User Consent Policy & UU Perlindungan Data Pribadi
+// Consent Management Platform (CMP) & Analytics Controller (Google AdSense retired)
+// Compliant with EU User Consent Policy & UU Perlindungan Data Pribadi
 
 const ADSENSE_CONFIG = {
-  publisherId: 'ca-pub-6180580801533680',
   gaMeasurementId: 'G-79X7K7H4MJ',
   supportEmail: 'setiawan.anton@gmail.com'
 };
@@ -66,7 +65,7 @@ class ConsentAndAdManager {
             Pemberitahuan Privasi & Cookie / Privacy & Cookie Notice
           </div>
           <p>
-            Situs ini menggunakan cookie teknis, Google Analytics 4 (${ADSENSE_CONFIG.gaMeasurementId}), dan Google AdSense (${ADSENSE_CONFIG.publisherId}) untuk menyajikan peta rute transportasi publik, menganalisis performa web, dan menayangkan iklan yang relevan. Sesuai EU User Consent Policy dan UU PDP, Anda dapat menyetujui atau mengatur preferensi Anda.
+            Situs ini menggunakan cookie teknis, Google Analytics 4 (${ADSENSE_CONFIG.gaMeasurementId}), dan mitra periklanan untuk menyajikan peta rute transportasi publik, menganalisis performa web, dan menayangkan iklan yang relevan. Sesuai EU User Consent Policy dan UU PDP, Anda dapat menyetujui atau mengatur preferensi Anda.
           </p>
         </div>
         <div class="cmp-actions">
@@ -121,13 +120,7 @@ class ConsentAndAdManager {
   }
 
   enableAdPersonalization() {
-    try {
-      if (typeof window.adsbygoogle !== 'undefined') {
-        (window.adsbygoogle = window.adsbygoogle || []).requestNonPersonalizedAds = 0;
-      }
-    } catch (e) {
-      console.warn('AdSense personalization update note:', e);
-    }
+    // No-op: Google AdSense has been retired across Vijeron sites.
   }
 
   bindPrivacyTriggers() {
@@ -187,7 +180,7 @@ class ConsentAndAdManager {
 
             <div class="preference-item">
               <div class="pref-label">
-                <label for="pref-ads"><strong>Personalisasi Iklan Google AdSense</strong></label>
+                <label for="pref-ads"><strong>Personalisasi Iklan Pihak Ketiga</strong></label>
                 <span class="pref-desc">Menampilkan iklan yang disesuaikan minat Anda. Jika dinonaktifkan, Anda tetap melihat iklan non-personalisasi.</span>
               </div>
               <input type="checkbox" id="pref-ads" ${consent.personalizedAds ? 'checked' : ''} aria-label="Izinkan Personalisasi Iklan" />
@@ -230,19 +223,7 @@ class ConsentAndAdManager {
   }
 
   initAdsenseUnits() {
-    // Graceful initialization of AdSense slots to avoid breaking if adblocker is active
-    window.addEventListener('load', () => {
-      try {
-        const adSlots = document.querySelectorAll('.adsbygoogle');
-        adSlots.forEach(slot => {
-          if (!slot.getAttribute('data-adsbygoogle-status')) {
-            (window.adsbygoogle = window.adsbygoogle || []).push({});
-          }
-        });
-      } catch (e) {
-        console.info('AdSense load info:', e);
-      }
-    });
+    // No-op: Google AdSense has been retired across Vijeron sites.
   }
 }
 
